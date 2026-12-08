@@ -1,0 +1,352 @@
+id,kategori,sub_kategori,brand,nama_produk,harga_min,harga_max,harga,harga_rentang,harga_asli,diskon_persen,segmen_harga,rating
+1,Face,Skin Tint,ESQA,Minimalist Blurring Serum Skin Tint SPF 35 PA++,139860,139860,139860.0,Tidak,189000.0,26.0,Menengah (100-250rb),4.8
+2,Face,Blush,ESQA,Wonder Crush Serum Liquid Blush,108750,108750,108750.0,Tidak,125000.0,13.0,Menengah (100-250rb),4.8
+3,Face,Skin Tint,Skintific,Daily Filter Perfect Skin Tint,73670,73670,73670.0,Tidak,139000.0,47.0,Murah (<100rb),4.7
+4,Face,Cushion,Timephoria,TIMELESS LUMINA MATTE PERFECTION CUSHION,135200,135200,135200.0,Tidak,169000.0,20.0,Menengah (100-250rb),4.8
+5,Face,Concealer,ESQA,Flawless Liquid Concealer,135000,135000,135000.0,Tidak,145000.0,6.9,Menengah (100-250rb),4.7
+6,Face,Blush,ESQA,Velvet Charm Powder Blush,115000,115000,115000.0,Tidak,125000.0,8.0,Menengah (100-250rb),4.7
+7,Face,Cushion,Skintific,Cover Glow Perfect Cushion,127200,154050,140625.0,Ya,,,Menengah (100-250rb),4.8
+8,Face,Skin Tint,Glad2Glow,FLAWLESS BLURRING SKIN TINT,39000,59000,49000.0,Ya,,,Murah (<100rb),4.7
+9,Face,Setting Spray,Pramy,Pramy Moisturizing Makeup Setting Spray (Matte Finish),109000,159000,134000.0,Ya,,,Menengah (100-250rb),4.8
+10,Face,Foundation,Skintific,Ultra Cover Powder Foundation,100320,144950,122635.0,Ya,,,Menengah (100-250rb),4.8
+11,Face,Contour & Bronzer,Timephoria,ECLIPSE SPARK 2 IN 1 FACE CONTOUR,119200,119200,119200.0,Tidak,149000.0,20.0,Menengah (100-250rb),4.8
+12,Face,Cushion,Skintific,Perfect Stay Serum Matte Cushion Foundation SPF50 PA++++,113760,145750,129755.0,Ya,,,Menengah (100-250rb),4.8
+13,Face,Skin Tint,Rose All Day,The Realest Lightweight Skin Tint,119250,119250,119250.0,Tidak,159000.0,25.0,Menengah (100-250rb),4.7
+14,Face,Powder,Make Over,Silky Smooth Translucent Powder,175000,175000,175000.0,Tidak,175000.0,0.0,Menengah (100-250rb),4.5
+15,Face,Setting Spray,Studio Tropik,Dreamsetter Glowy Setting Spray,53702,159285,106494.0,Ya,,,Menengah (100-250rb),4.7
+16,Face,Cushion,Skintific,REFILL Perfect Stay Velvet Matte Cushion,83500,126750,105125.0,Ya,,,Menengah (100-250rb),4.8
+17,Face,Cushion,Timephoria,TIMELESS UTOPIA GLOW PERFECTION CUSHION,143200,143200,143200.0,Tidak,179000.0,20.0,Menengah (100-250rb),4.8
+18,Face,Powder,Innisfree,No Sebum Mineral Powder,83200,83200,83200.0,Tidak,104000.0,20.0,Murah (<100rb),4.7
+19,Face,Cushion,Glad2Glow,Perfect Cover Cushion,96712,96712,96712.0,Tidak,109900.0,12.0,Murah (<100rb),4.8
+20,Face,Blush,Rose All Day,Cheeky Flush Liquid Blush,76300,76300,76300.0,Tidak,109000.0,30.0,Murah (<100rb),4.8
+21,Face,Setting Spray,Studio Tropik,Dreamsetter Setting Spray,53218,159285,106252.0,Ya,,,Menengah (100-250rb),4.7
+22,Face,Setting Spray,Pramy,Pramy Moisturizing Makeup Setting Spray (Dewy Finish),109000,159000,134000.0,Ya,,,Menengah (100-250rb),4.8
+23,Face,Powder,Luxcrime,LUXCRIME Blur & Cover Two Way Cake : Oil Control,103200,103200,103200.0,Tidak,129000.0,20.0,Menengah (100-250rb),4.8
+24,Face,Cushion,Skintific,REFILL Cover Glow Perfect Cushion,91850,126750,109300.0,Ya,,,Menengah (100-250rb),4.8
+25,Face,Concealer,Timephoria,TIMELESS VALORA FIT PERFECTION CONCEALER,62100,62100,62100.0,Tidak,69000.0,10.0,Murah (<100rb),4.9
+26,Face,Foundation,Glad2Glow,Perfect Blurring Powder Foundation,59000,89000,74000.0,Ya,,,Murah (<100rb),4.8
+27,Face,Blush,Mother of Pearl,BloomDrop Longwear Liquid Blush,103530,103530,103530.0,Tidak,119000.0,13.0,Menengah (100-250rb),4.8
+28,Face,Cushion,Skintific,REFILL Cover All Perfect Cushion,80160,126750,103455.0,Ya,,,Menengah (100-250rb),4.8
+29,Face,Cushion,Glad2Glow,Perfect Cover Glow Cushion,96712,109900,103306.0,Ya,,,Menengah (100-250rb),4.8
+30,Face,Primer,Mother of Pearl,Anti Cakey Lock and Smooth Gripping Primer,175420,175420,175420.0,Tidak,179000.0,2.0,Menengah (100-250rb),4.7
+31,Face,Foundation,Timephoria,Timeless Optima Cover-Blur Skin Perfection Powder Foundation,119200,119200,119200.0,Tidak,149000.0,20.0,Menengah (100-250rb),4.9
+32,Face,Cushion,Skintific,Perfect Stay Velvet Matte Cushion,113760,159000,136380.0,Ya,,,Menengah (100-250rb),4.8
+33,Face,Powder,Mother of Pearl,Microblur Translucent Loose Powder,136740,239250,187995.0,Ya,,,Menengah (100-250rb),4.7
+34,Face,Blush,Timephoria,PANDORA CHEEK LIQUID BLUSH,80100,80100,80100.0,Tidak,89000.0,10.0,Murah (<100rb),4.8
+35,Face,Setting Spray,Mother of Pearl,Bulletproof Set and Protect Continuous Mist - Satin,95460,150640,123050.0,Ya,,,Menengah (100-250rb),4.9
+36,Face,Powder,Skintific,Invisiblur All Day Loose Powder,110770,110770,110770.0,Tidak,209000.0,47.0,Menengah (100-250rb),4.8
+37,Face,Contour & Bronzer,Luxcrime,Luxcrime Sponge-Tip Seamless Liquid Contour,92650,92650,92650.0,Tidak,109000.0,15.0,Murah (<100rb),4.7
+38,Face,Concealer,Luxcrime,Luxcrime Instant Cover Hydralight Concealer,104720,104720,104720.0,Tidak,119000.0,12.0,Menengah (100-250rb),4.8
+39,Face,Skin Tint,Timephoria,TIMELESS FIXION ALL DAY PERFECTION SKIN TINT STICK,103200,103200,103200.0,Tidak,129000.0,20.0,Menengah (100-250rb),4.8
+40,Face,Setting Spray,Dazzle Me,Get a Grip! Makeup Setting Spray Fix,42900,42900,42900.0,Tidak,42900.0,0.0,Murah (<100rb),4.7
+41,Face,Concealer,Rose All Day,The Realest AiryFit Concealer,90300,90300,90300.0,Tidak,129000.0,30.0,Murah (<100rb),4.8
+42,Face,Setting Spray,Studio Tropik,DreamSetter Satin Make-up Setting Spray,53702,159285,106494.0,Ya,,,Menengah (100-250rb),4.8
+43,Face,Cushion,Make Over,Hydrastay Prismatic Glass Cushion,239000,239000,239000.0,Tidak,239000.0,0.0,Menengah (100-250rb),4.8
+44,Face,Powder,ESQA,Setting Powder,145000,145000,145000.0,Tidak,155000.0,6.5,Menengah (100-250rb),4.7
+45,Face,Cushion,Skintific,Cover All Perfect Cushion,113760,113760,113760.0,Tidak,237000.0,52.0,Menengah (100-250rb),4.7
+46,Face,Skin Tint,Luxcrime,Perfecting Hydralight® Skin Tint SPF 35,143650,143650,143650.0,Tidak,169000.0,15.0,Menengah (100-250rb),4.8
+47,Face,Foundation,Make Over,Powerstay 24H Matte Powder Foundation,225000,225000,225000.0,Tidak,225000.0,0.0,Menengah (100-250rb),4.8
+48,Face,Cushion,Jung Saem Mool,Essential Skin Nuder Cushion,434130,739000,586565.0,Ya,,,Premium (>250rb),4.8
+49,Face,Concealer,ESQA,Flawless Liquid Corrector,139000,165000,152000.0,Ya,,,Menengah (100-250rb),4.7
+50,Face,Cushion,Tirtir,Mask Fit Red Cushion 18gr,283500,283500,283500.0,Tidak,450000.0,37.0,Premium (>250rb),4.7
+51,Face,Primer,Studio Tropik,Elixir Priming Water,81180,138580,109880.0,Ya,,,Menengah (100-250rb),4.7
+52,Face,Blush,Wardah,Colorfit Cream Blush,63000,63000,63000.0,Tidak,63000.0,0.0,Murah (<100rb),4.8
+53,Face,Blush,Luxcrime,Blushin' Babe,95920,95920,95920.0,Tidak,109000.0,12.0,Murah (<100rb),4.8
+54,Face,Concealer,Mother of Pearl,C.M.I.I.W Skin Corrector,115430,115430,115430.0,Tidak,119000.0,3.0,Menengah (100-250rb),4.7
+55,Face,Powder,Luxcrime,Luxcrime Blur & Cover Two Way Cake : Silk Glow,103200,103200,103200.0,Tidak,129000.0,20.0,Menengah (100-250rb),4.8
+56,Face,Foundation,ESQA,Flawless Powder Foundation,148000,148000,148000.0,Tidak,160000.0,7.5,Menengah (100-250rb),4.7
+57,Face,Powder,Rose All Day,The Realest Airyset Loose Powder,111300,111300,111300.0,Tidak,159000.0,30.0,Menengah (100-250rb),4.8
+58,Face,Cushion,Jung Saem Mool,Essential Skin Nuder Cushion Mini,261250,261250,261250.0,Tidak,275000.0,5.0,Premium (>250rb),4.8
+59,Face,Setting Spray,Mother of Pearl,Bulletproof Set and Protect Continuous Mist - Matte,95460,134500,114980.0,Ya,,,Menengah (100-250rb),4.7
+60,Face,Foundation,Wardah,Colorfit Velvet Powder Foundation,98000,98000,98000.0,Tidak,98000.0,0.0,Murah (<100rb),4.7
+61,Face,Setting Spray,Jung Saem Mool,Essential Mool Micro Fitting Mist,399000,599000,499000.0,Ya,,,Premium (>250rb),4.9
+62,Face,Cushion,ESQA,Flawless Cushion Serum SPF 50+ PA+++ Satin,194650,194650,194650.0,Tidak,229000.0,15.0,Menengah (100-250rb),4.6
+63,Face,Blush,Barenbliss,Moist Mochi Paste Powder Blush,67425,67425,67425.0,Tidak,89900.0,25.0,Murah (<100rb),4.9
+64,Face,Blush,Hanasui,Perfect Cheek Blush & Go,34410,34410,34410.0,Tidak,46500.0,26.0,Murah (<100rb),4.7
+65,Face,Setting Spray,Pramy,Makeup Artist Setting Spray,269000,269000,269000.0,Tidak,269000.0,0.0,Premium (>250rb),4.7
+66,Face,Cushion,Wardah,Colorfit 5D Blur Cloud Cushion,159000,159000,159000.0,Tidak,159000.0,0.0,Menengah (100-250rb),4.8
+67,Face,Cushion,Laneige,LANEIGE Neo Cushion Glow SPF 50 PA+++,322000,322000,322000.0,Tidak,460000.0,30.0,Premium (>250rb),4.8
+68,Face,Foundation,Mother of Pearl,So X-TRA! Hybrid Matte Foundation Peptides Infused SPF 40 PA++,169150,169150,169150.0,Tidak,199000.0,15.0,Menengah (100-250rb),4.8
+69,Face,Cushion,Rose All Day,The Realest AiryFit Glow Cushion,132300,132300,132300.0,Tidak,189000.0,30.0,Menengah (100-250rb),4.8
+70,Face,Cushion,ESQA,Flawless Cushion Serum SPF 50+ PA++++ Velvet Matte,194650,194650,194650.0,Tidak,229000.0,15.0,Menengah (100-250rb),4.7
+71,Face,Concealer,Mother of Pearl,Cover Age High Coverage Creamy Concealer,116350,116350,116350.0,Tidak,179000.0,35.0,Menengah (100-250rb),4.8
+72,Face,Foundation,Maybelline,Superstay Lumi Matte Foundation,85195,85195,85195.0,Tidak,154900.0,45.0,Murah (<100rb),4.8
+73,Face,Powder,Luxcrime,FilterSkin Blurring Setting Powder,143650,143650,143650.0,Tidak,169000.0,15.0,Menengah (100-250rb),4.8
+74,Face,Cushion,Wardah,Lite Skin Filter Cushion,109000,109000,109000.0,Tidak,109000.0,0.0,Menengah (100-250rb),4.8
+75,Face,Foundation,Make Over,Perfect Cover Powder Foundation,185000,185000,185000.0,Tidak,185000.0,0.0,Menengah (100-250rb),4.8
+76,Face,Cushion,Guele Cosmetics,Bare Cushion,179740,179740,179740.0,Tidak,209000.0,14.0,Menengah (100-250rb),4.7
+77,Face,Foundation,Make Over,Powerstay 24H Weightless Liquid Foundation,215000,215000,215000.0,Tidak,215000.0,0.0,Menengah (100-250rb),4.8
+78,Face,Cushion,Glad2Glow,REFILL Perfect Cover Cushion,79000,79000,79000.0,Tidak,79000.0,0.0,Murah (<100rb),4.8
+79,Face,Powder,Dazzle Me,Better Than Filter HD Invisible Powder,65900,65900,65900.0,Tidak,65900.0,0.0,Murah (<100rb),4.6
+80,Face,Skin Tint,Wardah,Colorfit Supercharged Serum Tint,101000,101000,101000.0,Tidak,101000.0,0.0,Menengah (100-250rb),4.8
+81,Face,Setting Spray,Luxcrime,Luxcrime Ulti-Matte Oil Control Setting Spray,75650,135150,105400.0,Ya,,,Menengah (100-250rb),4.7
+82,Face,Powder,BLP Beauty,Face Powder 10 gr,143100,143100,143100.0,Tidak,159000.0,10.0,Menengah (100-250rb),4.6
+83,Face,Foundation,Mother of Pearl,C.O.A Center of Attention Ultra Cover Long-Lasting Powder Foundation,160650,160650,160650.0,Tidak,189000.0,15.0,Menengah (100-250rb),4.7
+84,Face,Blush,Rose All Day,Cheeky Veil Powder Blush,81750,81750,81750.0,Tidak,109000.0,25.0,Murah (<100rb),4.8
+85,Face,Powder,Innisfree,No Sebum Mineral Pact,151300,151300,151300.0,Tidak,178000.0,15.0,Menengah (100-250rb),4.7
+86,Face,Primer,Make Over,Velvet Mattifying Primer,119000,119000,119000.0,Tidak,119000.0,0.0,Menengah (100-250rb),4.5
+87,Face,Contour & Bronzer,Rose All Day,Seamless Touch Contour Stick,90300,90300,90300.0,Tidak,129000.0,30.0,Murah (<100rb),4.7
+88,Face,Blush,Emina,Glow All Day Liquid Blush,50000,50000,50000.0,Tidak,50000.0,0.0,Murah (<100rb),4.8
+89,Face,Cushion,Jung Saem Mool,Masterclass Radiant Cushion,765000,765000,765000.0,Tidak,850000.0,10.0,Premium (>250rb),4.8
+90,Face,Foundation,Maybelline,Superstay Flex 30H Powder Foundation,94869,94869,94869.0,Tidak,179000.0,47.0,Murah (<100rb),4.7
+91,Face,Foundation,Studio Tropik,Foundcealer 2 in 1 Foundation & Concealer,139860,139860,139860.0,Tidak,199800.0,30.0,Menengah (100-250rb),4.6
+92,Face,Blush,Hanasui,Next Level Bouncy Blush,38000,38000,38000.0,Tidak,50000.0,24.0,Murah (<100rb),4.9
+93,Face,Powder,Dazzle Me,Better than Filter Fixed Loose Powder,49900,54900,52400.0,Ya,,,Murah (<100rb),4.7
+94,Face,Contour & Bronzer,ESQA,Frame Flare Powder Bronzer,115000,115000,115000.0,Tidak,125000.0,8.0,Menengah (100-250rb),4.7
+95,Face,Setting Spray,Glad2Glow,Perfect Airbrush Setting Spray,60720,60720,60720.0,Tidak,69000.0,12.0,Murah (<100rb),4.9
+96,Face,Cushion,Espoir,Be Glow Volume Cushion,341050,341050,341050.0,Tidak,359000.0,5.0,Premium (>250rb),4.8
+97,Face,Cushion,Tirtir,Mask Fit AI Filter Cushion 18g,288000,288000,288000.0,Tidak,450000.0,36.0,Premium (>250rb),4.7
+98,Face,Setting Spray,Timephoria,TIMELESS SUPERNOVA SETTING SPRAY,99000,99000,99000.0,Tidak,99000.0,0.0,Murah (<100rb),4.8
+99,Face,Cushion,Jung Saem Mool,Essential Skin Nuder Longwear Cushion,664050,664050,664050.0,Tidak,699000.0,5.0,Premium (>250rb),4.7
+100,Face,Blush,Mother of Pearl,Bloom Maximum Intensity Pigment Blusher,104720,104720,104720.0,Tidak,119000.0,12.0,Menengah (100-250rb),4.8
+101,Face,Foundation,Skintific,Cover Smooth Blurring Foundation Stick,86880,86880,86880.0,Tidak,181000.0,52.0,Murah (<100rb),4.8
+102,Face,Lainnya,Focallure,Multi-Color Face Palette,95200,95200,95200.0,Tidak,119000.0,20.0,Murah (<100rb),4.9
+103,Face,Primer,Keana Nadeshiko,Goodbye Pore Makeup Base,320000,320000,320000.0,Tidak,320000.0,0.0,Premium (>250rb),4.9
+104,Face,Setting Spray,Dazzle Me,Get a Grip! Makeup Setting Spray Acne Soothing,42900,42900,42900.0,Tidak,42900.0,0.0,Murah (<100rb),4.6
+105,Face,Powder,Mercredi,POUDRE D’ESSENCE COUTURE Translucent powder,110400,110400,110400.0,Tidak,138000.0,20.0,Menengah (100-250rb),4.8
+106,Face,Blush,Luxcrime,Luxcrime Seamless Bouncy Blush,92650,92650,92650.0,Tidak,109000.0,15.0,Murah (<100rb),4.7
+107,Face,Foundation,Luxcrime,Seamless & Coverage Foundation Stick,126650,126650,126650.0,Tidak,149000.0,15.0,Menengah (100-250rb),4.8
+108,Face,Cushion,Studio Tropik,DreamSetter Airbrush Cover Cushion,139620,139620,139620.0,Tidak,179000.0,22.0,Menengah (100-250rb),4.7
+109,Face,Powder,ESQA,Minimalist Blurring Finishing Powder,136000,136000,136000.0,Tidak,145000.0,6.2,Menengah (100-250rb),4.9
+110,Face,Cushion,Espoir,Be Glow Volume Cushion Refill Set,459080,459080,459080.0,Tidak,499000.0,8.0,Premium (>250rb),4.8
+111,Face,Cushion,Espoir,Be Velvet Cover Cushion,341050,341050,341050.0,Tidak,359000.0,5.0,Premium (>250rb),4.8
+112,Face,Cushion,Barenbliss,Bloomatte Perfect Zoom Cover Cushion,127920,127920,127920.0,Tidak,159900.0,20.0,Menengah (100-250rb),4.7
+113,Face,Cushion,L'Oreal Paris,Infaillible 24H Fresh Wear Cushion Foundation,121369,121369,121369.0,Tidak,229000.0,47.0,Menengah (100-250rb),4.8
+114,Face,Setting Spray,Sea Makeup,Stayput Glow Fix Setting Spray,58000,88000,73000.0,Ya,,,Murah (<100rb),5.0
+115,Face,Highlighter,ESQA,Beam Flash Powder Highlighter,115000,115000,115000.0,Tidak,125000.0,8.0,Menengah (100-250rb),4.7
+116,Face,Contour & Bronzer,ESQA,Bitty Balm Stick Contour,138000,138000,138000.0,Tidak,145000.0,4.8,Menengah (100-250rb),4.6
+117,Face,Setting Spray,L'Oreal Paris,Infaillible 3-Second Setting Mist,115000,115000,115000.0,Tidak,115000.0,0.0,Menengah (100-250rb),4.7
+118,Face,Primer,Studio Tropik,Daily Priming Water Primer Make-up,35498,90110,62804.0,Ya,,,Murah (<100rb),4.8
+119,Face,Primer,Make Over,Skin Canvas Priming Moisturizer,165000,165000,165000.0,Tidak,165000.0,0.0,Menengah (100-250rb),5.0
+120,Face,Cushion,Barenbliss,Bloomdew Moonlight Dewy Mesh Cushion SPF 50 PA+++,169900,169900,169900.0,Tidak,169900.0,0.0,Menengah (100-250rb),4.7
+121,Face,Skin Tint,BLP Beauty,Face Base Skin Tint,179100,179100,179100.0,Tidak,199000.0,10.0,Menengah (100-250rb),4.9
+122,Face,Setting Spray,Glad2Glow,All DAY GLOW SETTING SPRAY,60720,60720,60720.0,Tidak,69000.0,12.0,Murah (<100rb),4.9
+123,Face,Blush,Etude,Lovely Cookie Blusher,82500,82500,82500.0,Tidak,110000.0,25.0,Murah (<100rb),4.7
+124,Face,Highlighter,Luxcrime,GemLuxe Highlighter Powder,122550,122550,122550.0,Tidak,129000.0,5.0,Menengah (100-250rb),4.8
+125,Face,Cushion,Espoir,Be Velvet Cover Cushion Refill Set,459080,459080,459080.0,Tidak,499000.0,8.0,Premium (>250rb),4.9
+126,Face,Highlighter,Espoir,STROBING HIGHLIGHTER,341050,341050,341050.0,Tidak,359000.0,5.0,Premium (>250rb),4.8
+127,Face,Cushion,Maybelline,Superstay Baby Matte Cushion,105947,105947,105947.0,Tidak,199900.0,47.0,Menengah (100-250rb),4.7
+128,Face,Cushion,Laneige,LANEIGE Neo Cushion Matte SPF 42 PA+++,322000,322000,322000.0,Tidak,460000.0,30.0,Premium (>250rb),4.8
+129,Face,Foundation,L'Oreal Paris,Infallible 32H Matte Cover Foundation,121847,121847,121847.0,Tidak,229900.0,47.0,Menengah (100-250rb),4.8
+130,Face,Blush,BLP Beauty,Baby Blush Butter Fudge Collection,92650,92650,92650.0,Tidak,109000.0,15.0,Murah (<100rb),4.7
+131,Face,Cushion,Finally Found You!,RICE+ PrismRadiant Skin Essence Cushion with AI-Powered Technology,203000,203000,203000.0,Tidak,203000.0,0.0,Menengah (100-250rb),4.5
+132,Face,Contour & Bronzer,Guele Cosmetics,SCULPT Contour Stick,154000,154000,154000.0,Tidak,154000.0,0.0,Menengah (100-250rb),4.8
+133,Face,Highlighter,Focallure,Starry Light Highlight,59925,59925,59925.0,Tidak,79900.0,25.0,Murah (<100rb),4.8
+134,Face,Foundation,Espoir,Be Glow Foundation,459080,459080,459080.0,Tidak,499000.0,8.0,Premium (>250rb),4.8
+135,Face,Skin Tint,L'Oreal Paris,Infaillible 24H Tinted Serum,116350,179900,148125.0,Ya,,,Menengah (100-250rb),4.6
+136,Face,Concealer,Studio Tropik,Hybrid Concealer,93522,93522,93522.0,Tidak,119900.0,22.0,Murah (<100rb),4.6
+137,Face,Foundation,Dear Me Beauty,Airy Poreless Fluid Foundation,113400,179000,146200.0,Ya,,,Menengah (100-250rb),4.7
+138,Face,Skin Tint,Finally Found You!,RICE+ GLASS AI SKIN TINT FLUID SUNSCREEN WITH BROAD SPECTRUM SPF 30 PA++++,141200,154400,147800.0,Ya,,,Menengah (100-250rb),4.4
+139,Face,Powder,Rose All Day,The Realest Lightweight Compact Powder,111750,111750,111750.0,Tidak,149000.0,25.0,Menengah (100-250rb),4.6
+140,Face,Blush,Haquhara,Blushy Intense Cream Blush,92829,92829,92829.0,Tidak,106700.0,13.0,Murah (<100rb),4.8
+141,Face,Blush,Mother of Pearl,Tender Touch Soft Ombré Powder Blush,129000,129000,129000.0,Tidak,129000.0,0.0,Menengah (100-250rb),4.8
+142,Face,Skin Tint,YOU Beauty,Cloud Touch 3% Niacinamide Brightening Skin Tint SPF 50 PA+++,124900,124900,124900.0,Tidak,124900.0,0.0,Menengah (100-250rb),4.8
+143,Face,Cushion,Jung Saem Mool,Skin Nuder Cover Layer Cushion,759050,759050,759050.0,Tidak,799000.0,5.0,Premium (>250rb),4.9
+144,Face,Powder,Carasun,Carasun Healthy Matte UV Compact Powder,70950,70950,70950.0,Tidak,129000.0,45.0,Murah (<100rb),4.7
+145,Face,Foundation,Maybelline,Fit Me Matte and Poreless Liquid Foundation,91107,171900,131504.0,Ya,,,Menengah (100-250rb),4.6
+146,Face,Setting Spray,Make Over,Hydrastay Lasting Glow Setting Spray,149000,149000,149000.0,Tidak,149000.0,0.0,Menengah (100-250rb),4.8
+147,Face,Cushion,Ariul,Ink Feather Cover Lasting Cushion,197400,197400,197400.0,Tidak,329000.0,40.0,Menengah (100-250rb),4.7
+148,Face,Primer,Mother of Pearl,Anti Cakey Grip & Glow Caviar Priming Mist,164680,164680,164680.0,Tidak,179000.0,8.0,Menengah (100-250rb),4.5
+149,Face,Cushion,Laneige,Neo Cushion Mewy,328300,328300,328300.0,Tidak,469000.0,30.0,Premium (>250rb),4.8
+150,Face,Cushion,Espoir,Mini Be Velvet Cover Cushion,179100,179100,179100.0,Tidak,199000.0,10.0,Menengah (100-250rb),4.9
+151,Face,Powder,Laneige,Neo Essential Blurring Powder,352000,352000,352000.0,Tidak,400000.0,12.0,Premium (>250rb),4.8
+152,Face,Blush,Klavuu,Urban Pearlsation Natural Powder Blusher,193500,193500,193500.0,Tidak,215000.0,10.0,Menengah (100-250rb),4.8
+153,Face,Setting Spray,Espoir,Fresh Setting Fixer,269100,269100,269100.0,Tidak,299000.0,10.0,Premium (>250rb),4.7
+154,Face,Powder,Guele Cosmetics,DUST Loose Powder,174000,209000,191500.0,Ya,,,Menengah (100-250rb),4.8
+155,Face,Powder,Studio Tropik,DreamSetter Airbrush Setting Powder,155844,155844,155844.0,Tidak,199800.0,22.0,Menengah (100-250rb),4.6
+156,Face,Primer,Jung Saem Mool,Skin Setting Tone-up Sun Base,520000,520000,520000.0,Tidak,520000.0,0.0,Premium (>250rb),4.7
+157,Face,Cushion,Espoir,Mini Be Glow Volume Cushion,189050,189050,189050.0,Tidak,199000.0,5.0,Menengah (100-250rb),4.7
+158,Face,Cushion,Tirtir,Mask Fit All Cover Cushion,297000,297000,297000.0,Tidak,450000.0,34.0,Premium (>250rb),4.7
+159,Face,Concealer,Maybelline,Fit Me Concealer,76945,139900,108422.0,Ya,,,Menengah (100-250rb),4.5
+160,Face,Foundation,Hanasui,Next Level Powder Foundation,98000,98000,98000.0,Tidak,98000.0,0.0,Murah (<100rb),5.0
+161,Face,Foundation,Luxcrime,Radiant Silk Foundation SPF 50 PA+++,134250,134250,134250.0,Tidak,179000.0,25.0,Menengah (100-250rb),4.7
+162,Face,Blush,ESQA,Bitty Balm Stick Blush,115000,115000,115000.0,Tidak,125000.0,8.0,Menengah (100-250rb),4.5
+163,Face,Powder,Emina,GlowFixer Blur Powder,55000,55000,55000.0,Tidak,55000.0,0.0,Murah (<100rb),5.0
+164,Face,Concealer,BLP Beauty,Face Concealer,72500,72500,72500.0,Tidak,145000.0,50.0,Murah (<100rb),4.7
+165,Face,Foundation,L'Oreal Paris,Infallible 24H Fresh Wear Powder Foundation,95347,95347,95347.0,Tidak,179900.0,47.0,Murah (<100rb),4.7
+166,Face,Skin Tint,Barenbliss,Bloomdew Inner Light Serum Tint,134900,134900,134900.0,Tidak,134900.0,0.0,Menengah (100-250rb),4.7
+167,Face,Cushion,Klavuu,BLUE PEARLSATION HIGH COVERAGE MARINE COLLAGEN AQUA CUSHION,386100,386100,386100.0,Tidak,429000.0,10.0,Premium (>250rb),4.7
+168,Face,Blush,Etude,Kong Kong Blusher,108500,108500,108500.0,Tidak,155000.0,30.0,Menengah (100-250rb),4.6
+169,Face,Concealer,Guele Cosmetics,BARE Concealer,154000,154000,154000.0,Tidak,154000.0,0.0,Menengah (100-250rb),4.8
+170,Face,Highlighter,ESQA,Bitty Balm Stick Highlighter,138000,138000,138000.0,Tidak,145000.0,4.8,Menengah (100-250rb),4.6
+171,Face,Setting Spray,Barenbliss,Locklook Dewy Setting Spray,79900,79900,79900.0,Tidak,79900.0,0.0,Murah (<100rb),4.8
+172,Face,Foundation,Azarine,It's So Porefect! Powder Foundation,53300,53300,53300.0,Tidak,82000.0,35.0,Murah (<100rb),4.6
+173,Face,Cushion,Jung Saem Mool,JUNGSAEMMOOL Essential Skin Nuder Cushion Indonesia Edition Set,764100,764100,764100.0,Tidak,849000.0,10.0,Premium (>250rb),4.7
+174,Face,Blush,Laka,Love Silk Blush,157680,157680,157680.0,Tidak,219000.0,28.0,Menengah (100-250rb),4.8
+175,Face,Setting Spray,Make Over,Powerstay Velvet Matte Setting Spray,149000,149000,149000.0,Tidak,149000.0,0.0,Menengah (100-250rb),5.0
+176,Face,Setting Spray,ESQA,Mist Universe Setting Spray,79000,147000,113000.0,Ya,,,Menengah (100-250rb),4.6
+177,Face,Powder,Jung Saem Mool,Skin Nuder Pact,593750,593750,593750.0,Tidak,625000.0,5.0,Premium (>250rb),4.5
+178,Face,Powder,Mother of Pearl,Microblur Translucent Pressed Powder,170100,170100,170100.0,Tidak,189000.0,10.0,Menengah (100-250rb),4.6
+179,Face,Cushion,Dazzle Me,Better Than Filter Maxnificent Essence Cushion,71900,71900,71900.0,Tidak,71900.0,0.0,Murah (<100rb),4.6
+180,Face,Blush,Make Over,Hydrastay Liquid Tint Blush,149000,149000,149000.0,Tidak,149000.0,0.0,Menengah (100-250rb),4.7
+181,Face,Foundation,Espoir,Be Velvet Foundation,459080,459080,459080.0,Tidak,499000.0,8.0,Premium (>250rb),4.8
+182,Face,Contour & Bronzer,Espoir,Be Glow Stick Shading,287200,287200,287200.0,Tidak,359000.0,20.0,Premium (>250rb),4.7
+183,Face,Primer,Dazzle Me,Supore-Fine Skin Makeup Primer,55900,55900,55900.0,Tidak,55900.0,0.0,Murah (<100rb),4.6
+184,Face,Skin Tint,Sea Makeup,Soft Focus Skin Perfector Tint,89000,89000,89000.0,Tidak,89000.0,0.0,Murah (<100rb),5.0
+185,Face,Contour & Bronzer,Mother of Pearl,Tender Touch Creamy Butter Bronzer,115430,115430,115430.0,Tidak,119000.0,3.0,Menengah (100-250rb),4.7
+186,Face,Powder,Emina,Bright Stuff Loose Powder,29500,29500,29500.0,Tidak,29500.0,0.0,Murah (<100rb),4.6
+187,Face,Skin Tint,Guele Cosmetics,BARE Skin Tint,194000,194000,194000.0,Tidak,194000.0,0.0,Menengah (100-250rb),4.7
+188,Face,Powder,YOU Beauty,YOU NoutriWear+ Airy Fit Loose Powder,73000,79900,76450.0,Ya,,,Murah (<100rb),4.6
+189,Face,Powder,Mercredi,SKINFINITE LUXE Flawless Finish Powder (Compact Powder),110400,110400,110400.0,Tidak,138000.0,20.0,Menengah (100-250rb),4.8
+190,Face,Skin Tint,Mercredi,Lumisilk Flawless Luminous Skin Tint,131600,131600,131600.0,Tidak,188000.0,30.0,Menengah (100-250rb),4.6
+191,Face,Cushion,Emina,Emina Glow Vibe Cushion,125000,125000,125000.0,Tidak,125000.0,0.0,Menengah (100-250rb),4.9
+192,Face,Lainnya,Etude,Reborn Maker,121800,121800,121800.0,Tidak,210000.0,42.0,Menengah (100-250rb),4.3
+193,Lips,Lip Tint & Stain,Timephoria,STELLAR DUST LIP STAIN,99960,99960,99960.0,Tidak,119000.0,16.0,Murah (<100rb),4.7
+194,Lips,Lip Cream & Matte,Make Over,Powerstay Glazed Lock Lip Pigment,149000,149000,149000.0,Tidak,149000.0,0.0,Menengah (100-250rb),4.8
+195,Lips,Lip Cream & Matte,Timephoria,ETERNAL LIP MATTE,99000,99000,99000.0,Tidak,99000.0,0.0,Murah (<100rb),4.8
+196,Lips,Lip Tint & Stain,Dear Me Beauty,Serum Lip Tint,29500,29500,29500.0,Tidak,59000.0,50.0,Murah (<100rb),4.6
+197,Lips,Lip Tint & Stain,Maybelline,Superstay Vinyl Ink Tint,76945,139900,108422.0,Ya,,,Menengah (100-250rb),4.7
+198,Lips,Lip Cream & Matte,Make Over,Powerstay Transferproof Matte Lip cream,131000,143000,137000.0,Ya,,,Menengah (100-250rb),4.7
+199,Lips,Lip Gloss & Vinyl,Timephoria,LUNARA FROST 3D LIP GLOSS,83160,83160,83160.0,Tidak,99000.0,16.0,Murah (<100rb),4.7
+200,Lips,Lip Liner,BLP Beauty,Lip Liner,94500,94500,94500.0,Tidak,105000.0,10.0,Murah (<100rb),4.8
+201,Lips,Lip Gloss & Vinyl,Timephoria,SPECTRA ULTRA STAY-SHINE TRANSFER PROOF LIP VINYL,103200,103200,103200.0,Tidak,129000.0,20.0,Menengah (100-250rb),4.8
+202,Lips,Lip Cream & Matte,Maybelline,Superstay Matte Ink,115000,258000,186500.0,Ya,,,Menengah (100-250rb),4.6
+203,Lips,Lainnya,Wardah,Glasting Liquid Lip,102000,102000,102000.0,Tidak,102000.0,0.0,Menengah (100-250rb),4.7
+204,Lips,Lip Tint & Stain,Timephoria,ALTERA BLURRING LIP TINT,95200,95200,95200.0,Tidak,119000.0,20.0,Murah (<100rb),4.7
+205,Lips,Lip Tint & Stain,Timephoria,AION SUPERSTAIN LIP TATTOO INK,99960,99960,99960.0,Tidak,119000.0,16.0,Murah (<100rb),4.8
+206,Lips,Lip Liner,Luxcrime,Ultra Smooth Lip Liner,87120,87120,87120.0,Tidak,99000.0,12.0,Murah (<100rb),4.7
+207,Lips,Lip Tint & Stain,Dear Me Beauty,Hydraglow Lip Stain,48950,48950,48950.0,Tidak,89000.0,45.0,Murah (<100rb),4.7
+208,Lips,Lip Balm & Oil,Glad2Glow,Glowy Tint Lip Balm,69520,69520,69520.0,Tidak,79000.0,12.0,Murah (<100rb),4.6
+209,Lips,Lip Gloss & Vinyl,Mother of Pearl,"G.W.S. (Gleaming, Wonderful, Shiny) Plump Gloss",54450,54450,54450.0,Tidak,99000.0,45.0,Murah (<100rb),4.6
+210,Lips,Lip Tint & Stain,Mother of Pearl,AM to PM Colorfast Hypertint,78210,78210,78210.0,Tidak,99000.0,21.0,Murah (<100rb),4.7
+211,Lips,Lip Cream & Matte,Rose All Day,Lip Mousse Records,74250,74250,74250.0,Tidak,99000.0,25.0,Murah (<100rb),4.7
+212,Lips,Lip Gloss & Vinyl,Rose All Day,Hot Shot Lip Gloss,74250,74250,74250.0,Tidak,99000.0,25.0,Murah (<100rb),4.8
+213,Lips,Lip Liner,Rose All Day,Don't Budge Lip Liner,74250,74250,74250.0,Tidak,99000.0,25.0,Murah (<100rb),4.8
+214,Lips,Lipstick,Make Over,Color Stick Matte Crayon,117000,119000,118000.0,Ya,,,Menengah (100-250rb),4.6
+215,Lips,Lip Tint & Stain,Luxcrime,Luxcrime Ultra Light Lip Stain,75650,75650,75650.0,Tidak,89000.0,15.0,Murah (<100rb),4.7
+216,Lips,Lip Cream & Matte,Wardah,Staylock Lip Matte,89000,89000,89000.0,Tidak,89000.0,0.0,Murah (<100rb),4.8
+217,Lips,Lip Balm & Oil,Timephoria,MILKYWAY MELTING LIP BALM,84150,84150,84150.0,Tidak,99000.0,15.0,Murah (<100rb),4.6
+218,Lips,Lipstick,Timephoria,ORION CLOUD MATTE INTENSE SMOOTH LIPSTICK,119200,119200,119200.0,Tidak,149000.0,20.0,Menengah (100-250rb),4.8
+219,Lips,Lipstick,Maybelline,Superstay Matte Ink Un-Nude Liquid Lipstick,125000,138900,131950.0,Ya,,,Menengah (100-250rb),4.6
+220,Lips,Lip Cream & Matte,Hanasui,Lip Cream,23716,23716,23716.0,Tidak,30800.0,23.0,Murah (<100rb),4.9
+221,Lips,Lip Cream & Matte,Hanasui,Next Level Liplast Cream,37500,37500,37500.0,Tidak,37500.0,0.0,Murah (<100rb),4.8
+222,Lips,Lip Cream & Matte,Hanasui,Lip Cream - Boba Edition,23716,23716,23716.0,Tidak,30800.0,23.0,Murah (<100rb),4.8
+223,Lips,Lip Cream & Matte,Timephoria,NEBULA VELVET LIP CREAM,99960,99960,99960.0,Tidak,119000.0,16.0,Murah (<100rb),4.7
+224,Lips,Lip Balm & Oil,Hanasui,Next Level Butter Balm Tint,31160,31160,31160.0,Tidak,41000.0,24.0,Murah (<100rb),4.8
+225,Lips,Lipstick,L'Oreal Paris,Infallible Matte Resistance Liquid Lipstick,82892,82892,82892.0,Tidak,156400.0,47.0,Murah (<100rb),4.8
+226,Lips,Lip Balm & Oil,Carasun,Solar Smart UV Lip Shield,80100,80100,80100.0,Tidak,89000.0,10.0,Murah (<100rb),4.8
+227,Lips,Lip Cream & Matte,Wardah,Matte Lip Cream,69500,72500,71000.0,Ya,,,Murah (<100rb),4.2
+228,Lips,Lip Tint & Stain,Espoir,Couture Lip Tint Fitting Blur,251100,251100,251100.0,Tidak,279000.0,10.0,Premium (>250rb),4.8
+229,Lips,Lip Tint & Stain,Maybelline,Superstay Teddy Tint,74677,74677,74677.0,Tidak,140900.0,47.0,Murah (<100rb),4.6
+230,Lips,Lip Gloss & Vinyl,Barenbliss,Aura Mood Transferproof Vinyl Lip Cream,86900,86900,86900.0,Tidak,86900.0,0.0,Murah (<100rb),4.8
+231,Lips,Lip Tint & Stain,Barenbliss,Lily Makes Luminous Glow Tint,79900,79900,79900.0,Tidak,79900.0,0.0,Murah (<100rb),4.7
+232,Lips,Lip Tint & Stain,Etude,Dear Darling Water Gel Tint,79200,79200,79200.0,Tidak,99000.0,20.0,Murah (<100rb),4.7
+233,Lips,Lip Tint & Stain,Barenbliss,Peach Makes Perfect Lip Tint,79900,79900,79900.0,Tidak,79900.0,0.0,Murah (<100rb),4.6
+234,Lips,Lip Cream & Matte,Mother of Pearl,My Perfect Nude Lip Cream,53550,53550,53550.0,Tidak,119000.0,55.0,Murah (<100rb),4.7
+235,Lips,Lip Tint & Stain,Espoir,Couture Lip Tint Glaze,134500,279000,206750.0,Ya,,,Menengah (100-250rb),4.7
+236,Lips,Lip Tint & Stain,Hanasui,Next Level Blurry Tint,29640,29640,29640.0,Tidak,39000.0,24.0,Murah (<100rb),4.9
+237,Lips,Lip Tint & Stain,Holika Holika,Heart Crush Glow Tint Air,108000,108000,108000.0,Tidak,120000.0,10.0,Menengah (100-250rb),4.6
+238,Lips,Lip Tint & Stain,Etude,Dear Darling Water Tint,76500,76500,76500.0,Tidak,85000.0,10.0,Murah (<100rb),4.7
+239,Lips,Lip Balm & Oil,Espoir,Nowear Lipstick Balming Glow,284050,284050,284050.0,Tidak,299000.0,5.0,Premium (>250rb),4.7
+240,Lips,Lip Cream & Matte,Timephoria,ELIXIR VELVET-SHINE SWITCHING LIP CREAM,99960,99960,99960.0,Tidak,119000.0,16.0,Murah (<100rb),4.8
+241,Lips,Lip Tint & Stain,Wardah,Moist Dew Tint,66000,66000,66000.0,Tidak,66000.0,0.0,Murah (<100rb),4.7
+242,Lips,Lip Tint & Stain,Laneige,JuicePop Box Lip Tint,213500,213500,213500.0,Tidak,305000.0,30.0,Menengah (100-250rb),4.9
+243,Lips,Lip Gloss & Vinyl,Dazzle Me,Ink-Vinyl Lip Lacquer,44000,44000,44000.0,Tidak,44000.0,0.0,Murah (<100rb),4.7
+244,Lips,Lip Balm & Oil,Tavi,Gel to Oil Staining Lip Glide,99000,99000,99000.0,Tidak,99000.0,0.0,Murah (<100rb),4.6
+245,Lips,Lip Tint & Stain,Laka,Fruity Glam Tint,199200,199200,199200.0,Tidak,249000.0,20.0,Menengah (100-250rb),4.9
+246,Lips,Lip Tint & Stain,Emina,Jelly Stain,59000,59000,59000.0,Tidak,59000.0,0.0,Murah (<100rb),4.7
+247,Lips,Lip Gloss & Vinyl,L'Oreal Paris,Infallible Laque Resistance,156400,156400,156400.0,Tidak,156400.0,0.0,Menengah (100-250rb),4.8
+248,Lips,Lip Tint & Stain,Laka,FRUITY GLAM TINT MINI,105780,105780,105780.0,Tidak,129000.0,18.0,Menengah (100-250rb),4.8
+249,Lips,Lip Gloss & Vinyl,Emina,Glosszilla Lightweight Lip Jelly Vinyl,69000,69000,69000.0,Tidak,69000.0,0.0,Murah (<100rb),4.8
+250,Lips,Lainnya,Timephoria,ORBITA LIP AND CHEEK BLURRING POT,101150,101150,101150.0,Tidak,119000.0,15.0,Menengah (100-250rb),4.7
+251,Lips,Lainnya,BLP Beauty,Lip Coat,74500,139000,106750.0,Ya,,,Menengah (100-250rb),4.5
+252,Lips,Lip Cream & Matte,Maybelline,Superstay Matte Ink Pink Edition,138900,138900,138900.0,Tidak,138900.0,0.0,Menengah (100-250rb),4.7
+253,Lips,Lipstick,Espoir,Nowear Lipstick Volume Matte,239200,239200,239200.0,Tidak,299000.0,20.0,Menengah (100-250rb),4.7
+254,Lips,Lainnya,BLP Beauty,Lip Coat Butter Fudge Collection,74500,74500,74500.0,Tidak,149000.0,50.0,Murah (<100rb),4.8
+255,Lips,Lip Gloss & Vinyl,Make Over,Amplify Fluid Glass,149000,149000,149000.0,Tidak,149000.0,0.0,Menengah (100-250rb),4.7
+256,Lips,Lip Cream & Matte,Rose All Day,Slip Velvet Lip Ink,64350,64350,64350.0,Tidak,99000.0,35.0,Murah (<100rb),4.7
+257,Lips,Lip Tint & Stain,Timephoria,APHRODITE EVERLASTING GLOSSY TINT,99960,99960,99960.0,Tidak,119000.0,16.0,Murah (<100rb),4.8
+258,Lips,Lip Tint & Stain,Tirtir,Waterism Glow Tint 1.8gr,91000,91000,91000.0,Tidak,140000.0,35.0,Murah (<100rb),4.7
+259,Lips,Lip Liner,Espoir,PLUMPIES OVERLIP LIP PENCIL,236550,236550,236550.0,Tidak,249000.0,5.0,Menengah (100-250rb),4.7
+260,Lips,Lip Tint & Stain,Amuse,Dew Tint Daisy,209300,209300,209300.0,Tidak,299000.0,30.0,Menengah (100-250rb),4.7
+261,Lips,Lip Cream & Matte,Dazzle Me,Ink-Matte Lip Cream,28900,28900,28900.0,Tidak,28900.0,0.0,Murah (<100rb),4.7
+262,Lips,Lip Tint & Stain,Etude,Fixing Tint,133250,133250,133250.0,Tidak,205000.0,35.0,Menengah (100-250rb),4.8
+263,Lips,Lip Balm & Oil,Luxcrime,Power Glasting Tinted Lip Oil,92650,92650,92650.0,Tidak,109000.0,15.0,Murah (<100rb),4.7
+264,Lips,Lip Gloss & Vinyl,Mother of Pearl,G.W.S X-TRA! Plump Gloss,92070,92070,92070.0,Tidak,99000.0,7.0,Murah (<100rb),4.8
+265,Lips,Lainnya,From This Island,Illipe Blurring Butter Pot,126650,126650,126650.0,Tidak,149000.0,15.0,Menengah (100-250rb),4.8
+266,Lips,Lainnya,Amuse,Powder Lip & Cheek,168350,168350,168350.0,Tidak,259000.0,35.0,Menengah (100-250rb),4.9
+267,Lips,Lip Tint & Stain,Etude,Over Glowy Tint,121900,121900,121900.0,Tidak,230000.0,47.0,Menengah (100-250rb),4.7
+268,Lips,Lip Tint & Stain,Amuse,Bebe Tint,239200,239200,239200.0,Tidak,299000.0,20.0,Menengah (100-250rb),4.7
+269,Lips,Lip Cream & Matte,Hanasui,Mattedorable Lip Cream - Matcha Latte Edition,23716,23716,23716.0,Tidak,30800.0,23.0,Murah (<100rb),4.8
+270,Lips,Lip Tint & Stain,Azarine,Play Pop Glossy Tint,51000,51000,51000.0,Tidak,75000.0,32.0,Murah (<100rb),4.8
+271,Lips,Lip Liner,Holika Holika,Mellow Blurring Lip Pencil,178000,178000,178000.0,Tidak,178000.0,0.0,Menengah (100-250rb),4.6
+272,Lips,Lipstick,Azarine,Mattelite Lock Lipstick,37050,37050,37050.0,Tidak,65000.0,43.0,Murah (<100rb),4.7
+273,Lips,Lip Tint & Stain,Azarine,Tinted Lippie Cake,35770,35770,35770.0,Tidak,49000.0,27.0,Murah (<100rb),4.6
+274,Lips,Lipstick,Laka,Bonding Glow Lipstick,199430,199430,199430.0,Tidak,259000.0,23.0,Menengah (100-250rb),4.8
+275,Lips,Lainnya,Laka,Devil Lip,199200,199200,199200.0,Tidak,249000.0,20.0,Menengah (100-250rb),4.8
+276,Lips,Lip Tint & Stain,Studio Tropik,DreamSetter Serum Stain,89380,89380,89380.0,Tidak,109000.0,18.0,Murah (<100rb),4.9
+277,Lips,Lip Gloss & Vinyl,ESQA,Lip Gloss,100000,105000,102500.0,Ya,,,Menengah (100-250rb),4.5
+278,Lips,Lip Cream & Matte,Dazzle Me,Ink-Mousse Lip Cream,44000,44000,44000.0,Tidak,44000.0,0.0,Murah (<100rb),4.6
+279,Lips,Lainnya,ESQA,Cool Edge Lip Blur,110000,110000,110000.0,Tidak,110000.0,0.0,Menengah (100-250rb),4.7
+280,Lips,Lip Balm & Oil,Rose All Day,Frosty Coat Lip Oil,70850,70850,70850.0,Tidak,109000.0,35.0,Murah (<100rb),4.6
+281,Lips,Lip Cream & Matte,Make Over,Intense Matte Lip Cream,119000,119000,119000.0,Tidak,119000.0,0.0,Menengah (100-250rb),4.5
+282,Lips,Lip Balm & Oil,Holika Holika,Glow Rise Balm,238000,238000,238000.0,Tidak,238000.0,0.0,Menengah (100-250rb),4.9
+283,Lips,Lip Gloss & Vinyl,Laka,Fruity Lip Glotioner,199200,199200,199200.0,Tidak,249000.0,20.0,Menengah (100-250rb),4.8
+284,Lips,Lip Tint & Stain,Barenbliss,Korean Bloomatte Full Bloom Transferproof Matte Tint LONGLAST 12H,62694,62694,62694.0,Tidak,72900.0,14.0,Murah (<100rb),4.6
+285,Lips,Lip Tint & Stain,Barenbliss,Apple Makes Adorable Mousse Tint,72900,72900,72900.0,Tidak,72900.0,0.0,Murah (<100rb),4.7
+286,Lips,Lip Tint & Stain,Amuse,Powder Velvet Tint,194250,194250,194250.0,Tidak,259000.0,25.0,Menengah (100-250rb),4.9
+287,Lips,Lipstick,Barenbliss,No Gravity Transferproof Matte Lipstick,72675,72675,72675.0,Tidak,96900.0,25.0,Murah (<100rb),4.7
+288,Lips,Lip Tint & Stain,Raecca,Glow Up Tint,83880,83880,83880.0,Tidak,83880.0,0.0,Murah (<100rb),5.0
+289,Lips,Lip Balm & Oil,Amuse,Tint Balm Keyring,135850,135850,135850.0,Tidak,209000.0,35.0,Menengah (100-250rb),4.8
+290,Lips,Lip Gloss & Vinyl,Rose All Day,Lip Gloss,77400,77400,77400.0,Tidak,129000.0,40.0,Murah (<100rb),4.5
+291,Lips,Lip Tint & Stain,Laka,Maxi Glayer Tint,199200,199200,199200.0,Tidak,249000.0,20.0,Menengah (100-250rb),4.4
+292,Lips,Lainnya,BLP Beauty,Lip Cotton,74500,74500,74500.0,Tidak,149000.0,50.0,Murah (<100rb),4.6
+293,Lips,Lip Tint & Stain,Bbia,Last Velvet Tint,199230,199230,199230.0,Tidak,229000.0,13.0,Menengah (100-250rb),4.7
+294,Lips,Lip Gloss & Vinyl,Barenbliss,Star-Glazing Steel Lipcerin,77314,77314,77314.0,Tidak,89900.0,14.0,Murah (<100rb),4.7
+295,Lips,Lip Tint & Stain,Emina,Glass Tint,69500,69500,69500.0,Tidak,69500.0,0.0,Murah (<100rb),4.9
+296,Lips,Lip Tint & Stain,Amuse,Jel-Fit Tint,74750,74750,74750.0,Tidak,299000.0,75.0,Murah (<100rb),4.6
+297,Lips,Lip Gloss & Vinyl,Make Over,[LIMITED EDITION] Make Over Glassy Lip Lacquer X Hian Tjen - Lipstik Lip Gloss Make Up,149000,149000,149000.0,Tidak,149000.0,0.0,Menengah (100-250rb),4.7
+298,Lips,Lip Tint & Stain,Bbia,Last Velvet Tint Mini,98100,98100,98100.0,Tidak,109000.0,10.0,Murah (<100rb),4.5
+299,Lips,Lipstick,Jung Saem Mool,New Classic Shine Lipstick,436170,436170,436170.0,Tidak,469000.0,7.0,Premium (>250rb),4.7
+300,Lips,Lip Liner,Mother of Pearl,Lip Sculptor,103530,103530,103530.0,Tidak,119000.0,13.0,Menengah (100-250rb),5.0
+301,Lips,Lip Cream & Matte,Barenbliss,Cherry Makes Cheerful Lip Velvet,69000,72900,70950.0,Ya,,,Murah (<100rb),4.6
+302,Lips,Lip Cream & Matte,Barenbliss,Aura Mood Transferproof Matte Lip Cream,86900,86900,86900.0,Tidak,86900.0,0.0,Murah (<100rb),4.9
+303,Lips,Lip Tint & Stain,Laka,Popping Balloon Tint,199200,199200,199200.0,Tidak,249000.0,20.0,Menengah (100-250rb),4.7
+304,Lips,Lip Gloss & Vinyl,Jung Saem Mool,JUNGSAEMMOOL LIP-PRESSION METAL SERUM GLOSS,386100,386100,386100.0,Tidak,429000.0,10.0,Premium (>250rb),4.8
+305,Lips,Lip Cream & Matte,Colorkey,All-Day Lock Lip Matte,67640,67640,67640.0,Tidak,89000.0,24.0,Murah (<100rb),5.0
+306,Lips,Lip Tint & Stain,Jacquelle Beaute,Cloud Tint,83300,101150,92225.0,Ya,,,Murah (<100rb),4.3
+307,Lips,Lip Tint & Stain,Jacquelle Beaute,Dew Tint Devil Wears Prada Edition,103500,103500,103500.0,Tidak,138000.0,25.0,Menengah (100-250rb),4.7
+308,Lips,Lip Tint & Stain,ESQA,Slick Drip Serum Lip Tint,105000,105000,105000.0,Tidak,105000.0,0.0,Menengah (100-250rb),4.6
+309,Lips,Lip Gloss & Vinyl,BLP Beauty,Lip Vinyl,52500,52500,52500.0,Tidak,105000.0,50.0,Murah (<100rb),4.6
+310,Lips,Lip Tint & Stain,YOU Beauty,Cloud Paint Airy Fixing Lip Tint,79900,79900,79900.0,Tidak,79900.0,0.0,Murah (<100rb),4.8
+311,Lips,Lip Gloss & Vinyl,Jacquelle Beaute,Jacquelle Lip Gloss Serum,76450,76450,76450.0,Tidak,139000.0,45.0,Murah (<100rb),4.8
+312,Lips,Lainnya,Rose All Day,Poof! Blurring Pot,70850,70850,70850.0,Tidak,109000.0,35.0,Murah (<100rb),4.7
+313,Lips,Lip Cream & Matte,Soulyu,Fluffy Haze Lip Velvet,69300,69300,69300.0,Tidak,99000.0,30.0,Murah (<100rb),4.8
+314,Lips,Lainnya,BLP Beauty,Lip Gel,64500,64500,64500.0,Tidak,129000.0,50.0,Murah (<100rb),4.6
+315,Lips,Lip Balm & Oil,Amuse,Care Balm Keyring,163020,163020,163020.0,Tidak,209000.0,22.0,Menengah (100-250rb),4.7
+316,Lips,Lip Tint & Stain,Dear Me Beauty,Velvet Lip Tint,51350,51350,51350.0,Tidak,79000.0,35.0,Murah (<100rb),4.6
+317,Lips,Lip Tint & Stain,Soulyu,Intense Stay Lip Stain,77350,77350,77350.0,Tidak,119000.0,35.0,Murah (<100rb),4.5
+318,Lips,Lip Cream & Matte,Wardah,Colorfit Velvet Matte Lip Mousse,84000,84000,84000.0,Tidak,84000.0,0.0,Murah (<100rb),4.6
+319,Lips,Lip Tint & Stain,Laka,Popping Balloon Tint Mini,109650,109650,109650.0,Tidak,129000.0,15.0,Menengah (100-250rb),4.6
+320,Lips,Lip Gloss & Vinyl,Maybelline,Superstay Vinyl Ink Sauce Limited Edition,76945,76945,76945.0,Tidak,139900.0,45.0,Murah (<100rb),4.8
+321,Lips,Lip Cream & Matte,YOU Beauty,Cloud Paint Matte Lasting Lip Cream,79900,79900,79900.0,Tidak,79900.0,0.0,Murah (<100rb),4.7
+322,Lips,Lip Tint & Stain,Jung Saem Mool,LIP-PRESSION See-Through Tint,359100,359100,359100.0,Tidak,399000.0,10.0,Premium (>250rb),4.5
+323,Lips,Lip Tint & Stain,Milktouch,milktouch Jelly Fit Tinted Glow Tint,98000,98000,98000.0,Tidak,245000.0,60.0,Murah (<100rb),4.9
+324,Lips,Lip Balm & Oil,Emina,Hyalupeptide Color Melt Balm,68000,68000,68000.0,Tidak,68000.0,0.0,Murah (<100rb),4.7
+325,Lips,Lip Tint & Stain,Wardah,Airbrush Lip Tint,73000,73000,73000.0,Tidak,73000.0,0.0,Murah (<100rb),4.5
+326,Lips,Lip Tint & Stain,Emina,Airy Surprise Tint,69500,69500,69500.0,Tidak,69500.0,0.0,Murah (<100rb),4.7
+327,Lips,Lip Cream & Matte,Wardah,Blur-Ink Lip Plush,84000,84000,84000.0,Tidak,84000.0,0.0,Murah (<100rb),
+328,Lips,Lipstick,Jung Saem Mool,New Classic Matte Lipstick,436170,436170,436170.0,Tidak,469000.0,7.0,Premium (>250rb),4.8
+329,Lips,Lainnya,Raine Beauty,Lip Hug Cashmere Kiss,129480,129480,129480.0,Tidak,156000.0,17.0,Menengah (100-250rb),4.7
+330,Lips,Lip Balm & Oil,Amuse,Dew Balm,194350,194350,194350.0,Tidak,299000.0,35.0,Menengah (100-250rb),4.5
+331,Lips,Lip Gloss & Vinyl,Focallure,Watery Glow Lip Gloss,51350,51350,51350.0,Tidak,79000.0,35.0,Murah (<100rb),4.9
+332,Lips,Lip Tint & Stain,Emina,Glossy Stain,56000,56000,56000.0,Tidak,56000.0,0.0,Murah (<100rb),4.6
+333,Lips,Lip Balm & Oil,ESQA,Juicy Joy Serum Lip Oil,109000,109000,109000.0,Tidak,109000.0,0.0,Menengah (100-250rb),4.7
+334,Lips,Lip Liner,Clio,Velvet Lip Pencil,154100,154100,154100.0,Tidak,230000.0,33.0,Menengah (100-250rb),4.8
+335,Lips,Lip Cream & Matte,Focallure,Lip Cream,51350,51350,51350.0,Tidak,79000.0,35.0,Murah (<100rb),4.8
+336,Lips,Lainnya,Raecca,Swipe To Glow,95880,95880,95880.0,Tidak,95880.0,0.0,Murah (<100rb),4.9
+337,Lips,Lip Balm & Oil,Buttered,Buttered Lip Oil,45500,45500,45500.0,Tidak,65000.0,30.0,Murah (<100rb),4.6
+338,Lips,Lip Cream & Matte,Focallure,Multi-Use Lip Cream,57750,57750,57750.0,Tidak,77000.0,25.0,Murah (<100rb),4.7
+339,Lips,Lip Tint & Stain,Holika Holika,Water Vibe Tint,128000,128000,128000.0,Tidak,128000.0,0.0,Menengah (100-250rb),4.7
+340,Lips,Lip Tint & Stain,L'Oreal Paris,Hyaluron Tint Lip Stain Serum,149500,149500,149500.0,Tidak,149500.0,0.0,Menengah (100-250rb),5.0
+341,Lips,Lipstick,Emina,Creamatte Lipstick,48500,52000,50250.0,Ya,,,Murah (<100rb),4.4
+342,Lips,Lip Cream & Matte,Into You,X M.LanPanda Shero Super Matte Lip & Cheek Mud,115000,115000,115000.0,Tidak,125000.0,8.0,Menengah (100-250rb),4.8
+343,Lips,Lip Gloss & Vinyl,Luxcrime,Luxcrime Shine Addict Lip Vinyl,71200,71200,71200.0,Tidak,89000.0,20.0,Murah (<100rb),4.4
+344,Lips,Lip Tint & Stain,Bbia,BBIA Last Velvet Lip Tint (Note Edition),44700,44700,44700.0,Tidak,149000.0,70.0,Murah (<100rb),4.8
+345,Lips,Lip Cream & Matte,Into You,Customized Airy Lip Mud,105800,105800,105800.0,Tidak,115000.0,8.0,Menengah (100-250rb),4.0
+346,Lips,Lainnya,BLP Beauty,Lip Bullet,69500,129000,99250.0,Ya,,,Murah (<100rb),4.5
+347,Lips,Lip Liner,KIVA Beauty,Lip Shape Liner,79980,79980,79980.0,Tidak,129000.0,38.0,Murah (<100rb),4.8
+348,Lips,Lip Gloss & Vinyl,Focallure,Lip Serum Gloss,57750,57750,57750.0,Tidak,77000.0,25.0,Murah (<100rb),4.8
+349,Lips,Lainnya,Raecca,The Bloom,113880,113880,113880.0,Tidak,113880.0,0.0,Menengah (100-250rb),
+350,Lips,Lip Gloss & Vinyl,Barenbliss,Plum Makes Plumping Lip Gloss,72900,72900,72900.0,Tidak,72900.0,0.0,Murah (<100rb),4.7
+351,Lips,Lainnya,BLP Beauty,Lip Petals,74500,74500,74500.0,Tidak,149000.0,50.0,Murah (<100rb),4.5
